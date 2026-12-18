@@ -1402,7 +1402,7 @@ class Worksheet extends WriterPart
         $objWriter->startElement('sheetData');
 
         // Get column count
-        $colCount = Coordinate::columnIndexFromString($worksheet->getHighestColumn());
+        $colCount = Coordinate::columnIndexFromString($worksheet->getHighestDataColumn());
 
         // Highest row number
         $highestRow = $worksheet->getHighestRow();
